@@ -2,8 +2,8 @@
 
 - prefix:
   * `1`: 
-    * `Mobile > Fidélisation avec abonnement` (adv, mev ou rcs)
-    * Open composante mobile modification (adv, mev ou rcs)
+    * `Mobile > Fidélisation avec abonnement` (ADV, MEV ou RCS)
+    * Open composante mobile modification (ADV, MEV ou RCS)
     * Open Multiligne Modification (MEV uniquement)
   * `2`: 
     * `Mobile > Souscription avec abonnement` (acquisition postpaid)
@@ -16,17 +16,17 @@
     * Open composante internet modification 
   * `5`: Assurance
   * `6`:
-    * `Convergence > Open`: acquisition, modification / migration (adv, mev, rcs) 
+    * `Convergence > Open`: acquisition, modification / migration (ADV, MEV ou RCS) 
     * `Convergence > Déjà OPEN`
   * `7`:
     * `Mobile > Souscription sans abonnement` (acquisition mobicarte)
-  * `z`: visionneuse
+  * `Z`: visionneuse
 
 - unique key: (based on prefix)
   * `1`: Par ordre de priorité:
-    1. `adv-…`
-    1. `mev-…`
-    1. `rcs-…`
+    1. `ADV-…`
+    1. `MEV-…`
+    1. `RCS-…`
 
   * `2`: Num SIM pour les acquisition, num tel pour les meg et autres modifications (par ordre de priorités: numéro portés si portage, sinon le nouveau numéro pour les acquisitions)
 
