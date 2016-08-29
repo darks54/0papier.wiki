@@ -23,22 +23,22 @@
   * `z`: visionneuse
 
 - unique key: (based on prefix)
-  * `1`: unique numbers given on last page. By order of priority:
+  * `1`: Par ordre de priorité:
     1. `adv-…`
     1. `mev-…`
     1. `rcs-…`
 
-  * `2`: SIM number pour les acquisition, cell number pour les meg et autres modifications (par ordre de priorités: numéro portés si portage, sinon le nouveau numéro pour les acquisitions)
+  * `2`: Num SIM pour les acquisition, num tel pour les meg et autres modifications (par ordre de priorités: numéro portés si portage, sinon le nouveau numéro pour les acquisitions)
 
-  * `3`: unique number (`pre-…`) if available on last page. Cell number otherwise.
+  * `3`: numaccord_pcm.
 
-  * `4`: store ID + YYYYMMJJHHMMSS
+  * `4`: ID magasin + YYYYMMJJHHMM + dernier caractère du nom du poste
 
-  * `5`: unique number available on last page
+  * `5`: chiffre unique disponible sur la dernière page
 
   * `6`: mobile part unique key based on prefix (1 or 2)
 
-  * `7`: msisdn
+  * `7`: msisdn ( num tel )
 
 
 => final PDF name: prefix + unique key + PDF number
