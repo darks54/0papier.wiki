@@ -21,6 +21,8 @@
   * `7`:
     * `Mobile > Souscription sans abonnement` (acquisition mobicarte)
   * `Z`: visionneuse
+  * `C`: Offre Mobile OBS - VPC
+  * `E`: Offre pro home et orange pro - VSE
 
 - unique key: (based on prefix)
   * `1`: Par ordre de priorité:
